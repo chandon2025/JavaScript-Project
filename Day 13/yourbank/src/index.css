@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-bg font-sans text-white antialiased; }
+}
+
+@layer components {
+  .btn-lime { @apply inline-flex items-center justify-center rounded-full bg-lime px-6 py-3 text-sm font-medium text-black transition hover:bg-lime-dark; }
+  .btn-dark { @apply inline-flex items-center justify-center rounded-full border border-line bg-[#262626] px-6 py-3 text-sm font-medium text-white transition hover:border-lime/40; }
+  .btn-ghost { @apply inline-flex items-center justify-center rounded-full border border-line bg-[#1e1e1e] px-5 py-2.5 text-xs font-medium text-white transition hover:border-lime/40; }
+  .panel { @apply rounded-3xl border border-line bg-[#1c1c1c]; }
+  .card { @apply rounded-2xl border border-line bg-card; }
+  .dots { background-image: radial-gradient(rgba(198,255,51,.35) 1px, transparent 1.5px); background-size: 8px 8px; }
+  .icon-ring { @apply flex h-12 w-12 items-center justify-center rounded-full bg-lime/10 text-lime ring-8 ring-lime/5; }
+}
