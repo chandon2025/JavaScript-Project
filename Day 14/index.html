@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- নেভিগেশন বার -->
+  <header>
+    <nav class="navbar">
+      <a href="#home" class="logo">DevPortfolio</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button id="themeToggle" aria-label="Toggle Dark Mode">🌙</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle Menu">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- হিরো সেকশন -->
+  <section id="home" class="hero">
+    <div class="container">
+      <p class="greeting">Hello, I'm</p>
+      <h1>Chandon</h1>
+      <h2>Frontend Web Developer</h2>
+      <p class="hero-desc">
+        I build clean, responsive, and user-friendly websites using modern web technologies.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn primary">View Projects</a>
+        <a href="#contact" class="btn secondary">Contact Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- অ্যাবাউট ও স্কিলস সেকশন -->
+  <section id="about" class="section">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <p class="about-text">
+        I am a passionate developer focused on crafting simple, fast, and accessible web applications. I enjoy turning complex problems into intuitive designs.
+      </p>
+      <div class="skills">
+        <span>HTML5</span>
+        <span>CSS3</span>
+        <span>JavaScript</span>
+        <span>React</span>
+        <span>Git & GitHub</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- প্রজেক্টস সেকশন -->
+  <section id="projects" class="section bg-alt">
+    <div class="container">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <div class="card">
+          <h3>Portfolio Website</h3>
+          <p>A clean, lightweight personal portfolio built with vanilla HTML, CSS, and JavaScript.</p>
+          <a href="#" class="card-link">View Project →</a>
+        </div>
+        <div class="card">
+          <h3>Task Manager App</h3>
+          <p>A simple to-do application with local storage persistence and filter options.</p>
+          <a href="#" class="card-link">View Project →</a>
+        </div>
+        <div class="card">
+          <h3>Weather Dashboard</h3>
+          <p>Real-time weather forecast interface powered by a public weather API.</p>
+          <a href="#" class="card-link">View Project →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- কন্টাক্ট সেকশন -->
+  <section id="contact" class="section">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <form id="contactForm" class="contact-form">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn primary">Send Message</button>
+        <p id="formStatus" class="form-status"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ফুটার -->
+  <footer>
+    <p>© 2026 DevPortfolio. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
