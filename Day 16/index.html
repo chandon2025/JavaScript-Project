@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator-container">
+        <div class="calculator">
+            <!-- ডিসপ্লে অংশ -->
+            <div class="display">
+                <div class="top-bar">
+                    <button id="toggle-sci" class="mode-btn">Scientific</button>
+                    <button id="toggle-history" class="mode-btn">History</button>
+                </div>
+                <div id="previous-operand" class="previous-operand"></div>
+                <div id="current-operand" class="current-operand">0</div>
+            </div>
+
+            <!-- সায়েন্টিফিক বাটন (ডিফল্টভাবে লুকানো থাকবে) -->
+            <div id="sci-buttons" class="sci-grid hidden">
+                <button onclick="appendFunction('sin(')">sin</button>
+                <button onclick="appendFunction('cos(')">cos</button>
+                <button onclick="appendFunction('tan(')">tan</button>
+                <button onclick="appendFunction('√(')">√</button>
+                <button onclick="appendOperator('^')">^</button>
+                <button onclick="appendOperator('(')">(</button>
+                <button onclick="appendOperator(')')">)</button>
+                <button onclick="appendConstant('π')">π</button>
+            </div>
+
+            <!-- মূল বাটন গ্রিড -->
+            <div class="buttons-grid">
+                <button class="btn-clear" onclick="clearAll()">AC</button>
+                <button class="btn-delete" onclick="deleteLast()">DEL</button>
+                <button class="btn-operator" onclick="appendOperator('%')">%</button>
+                <button class="btn-operator" onclick="appendOperator('÷')">÷</button>
+
+                <button onclick="appendNumber('7')">7</button>
+                <button onclick="appendNumber('8')">8</button>
+                <button onclick="appendNumber('9')">9</button>
+                <button class="btn-operator" onclick="appendOperator('×')">×</button>
+
+                <button onclick="appendNumber('4')">4</button>
+                <button onclick="appendNumber('5')">5</button>
+                <button onclick="appendNumber('6')">6</button>
+                <button class="btn-operator" onclick="appendOperator('-')">-</button>
+
+                <button onclick="appendNumber('1')">1</button>
+                <button onclick="appendNumber('2')">2</button>
+                <button onclick="appendNumber('3')">3</button>
+                <button class="btn-operator" onclick="appendOperator('+')">+</button>
+
+                <button class="btn-zero" onclick="appendNumber('0')">0</button>
+                <button onclick="appendNumber('.')">.</button>
+                <button class="btn-equals" onclick="calculate()">=</button>
+            </div>
+        </div>
+
+        <!-- হিস্ট্রি প্যানেল -->
+        <div id="history-panel" class="history-panel hidden">
+            <div class="history-header">
+                <h3>History</h3>
+                <button onclick="clearHistory()">Clear</button>
+            </div>
+            <ul id="history-list"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
