@@ -79,7 +79,7 @@ export const HomePage: React.FC = () => {
             <p>
               <span>Located</span>
               <span>in the</span>
-              <span>Netherlands</span>
+              <span>Bangladesh</span>
             </p>
             <svg width="300" height="121" viewBox="0 0 300 121" fill="none" xmlns="http://www.w3.org/2000/svg">
               <path
