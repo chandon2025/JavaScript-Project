@@ -83,6 +83,7 @@ html, body {
   margin: 0;
   padding: 0;
   overflow-x: hidden;
+  overflow-y: auto;
 }
 
 body {
@@ -94,7 +95,7 @@ body {
   font-style: normal;
   font-size: clamp(16px, 1.2vw, 19px);
   background-color: var(--color-white);
-  overscroll-behavior-y: none;
+  overscroll-behavior-y: auto;
 }
 
 body.theme-dark-body {
