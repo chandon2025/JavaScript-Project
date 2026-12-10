@@ -98,7 +98,7 @@ export const Footer: React.FC<FooterProps> = ({ compact = false }) => {
               <h2>
                 <span>
                   <span className="profile-picture">
-                    <img src="/assets/img/portrait.jpg" alt="Portfolio Portrait" />
+                    <img src="/assets/img/portrait.jpeg" alt="Portfolio Portrait" />
                   </span>
                   Let’s work
                 </span>
@@ -122,10 +122,10 @@ export const Footer: React.FC<FooterProps> = ({ compact = false }) => {
 
           <div className="btn-contact-row">
             <MagneticButton variant="normal" href="mailto:info@dennissnellenberg.com">
-              info@dennissnellenberg.com
+              chandonkumer2021@gmail.com
             </MagneticButton>
             <MagneticButton variant="normal" href="tel:+31627847430">
-              +31 6 27 84 74 30
+               +880 1568744186
             </MagneticButton>
           </div>
         </div>

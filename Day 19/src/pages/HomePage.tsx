@@ -71,7 +71,7 @@ export const HomePage: React.FC = () => {
           className="personal-image"
           style={{ transform: `translate3d(0, ${heroParallax}px, 0)` }}
         >
-          <img src="/assets/img/portrait.jpg" alt="Portfolio portrait" />
+          <img src="/assets/img/portrait.jpeg" alt="Portfolio portrait" />
         </div>
 
         <div className="container large get-height">
@@ -111,10 +111,10 @@ export const HomePage: React.FC = () => {
           <div className="name-h1">
             <div className="name-wrap">
               <h1>
-                Dennis Snellenberg<span className="spacer">—</span>
+                Chandon Kumar Sarker<span className="spacer">—</span>
               </h1>
               <h1 aria-hidden="true">
-                Dennis Snellenberg<span className="spacer">—</span>
+                Chandon kumar Sarker<span className="spacer">—</span>
               </h1>
             </div>
           </div>

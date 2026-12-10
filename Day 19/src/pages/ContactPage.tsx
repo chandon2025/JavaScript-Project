@@ -140,8 +140,8 @@ export const ContactPage: React.FC = () => {
             <aside className="contact-sidebar-col">
               <div>
                 <h5>Contact Details</h5>
-                <a href="mailto:info@dennissnellenberg.com">info@dennissnellenberg.com</a>
-                <a href="tel:+31627847430">+31 6 27 84 74 30</a>
+                <a href="mailto:info@dennissnellenberg.com">chandonkumer2021@gmail.com</a>
+                <a href="tel:+31627847430"> 01568744186 </a>
               </div>
 
               <div>
@@ -149,7 +149,7 @@ export const ContactPage: React.FC = () => {
                 <p>Dennis Snellenberg B.V.</p>
                 <p>CoC: 92411711</p>
                 <p>VAT: NL866034080B01</p>
-                <p>Location: The Netherlands</p>
+                <p>Location: Bangladesh</p>
               </div>
 
               <div>

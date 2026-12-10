@@ -58,8 +58,8 @@ export const Navbar: React.FC<NavbarProps> = ({ theme = 'dark' }) => {
                   <div className="cbd">
                     <span className="code-by">Code by </span>
                     <span className="dennis">
-                      <span className="dennis-span">Dennis</span>{' '}
-                      <span className="snellenberg">Snellenberg</span>
+                      <span className="dennis-span">Chandon</span>{' '}
+                      <span className="snellenberg">Kumar</span>
                     </span>
                   </div>
                 </div>
