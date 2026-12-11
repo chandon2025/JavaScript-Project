@@ -121,7 +121,7 @@ export const Footer: React.FC<FooterProps> = ({ compact = false }) => {
           </div>
 
           <div className="btn-contact-row">
-            <MagneticButton variant="normal" href="mailto:info@dennissnellenberg.com">
+            <MagneticButton variant="normal" href="mailto:chandonkumer2021@gmail.com">
               chandonkumer2021@gmail.com
             </MagneticButton>
             <MagneticButton variant="normal" href="tel:+31627847430">

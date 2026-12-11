@@ -115,7 +115,7 @@ export const ContactPage: React.FC = () => {
                       id="message"
                       rows={5}
                       required
-                      placeholder="Hello Dennis, can you help me with ... *"
+                      placeholder="Hello Chandon, can you help me with ... *"
                       value={formState.message}
                       onChange={(e) => setFormState({ ...formState, message: e.target.value })}
                     />
@@ -140,13 +140,13 @@ export const ContactPage: React.FC = () => {
             <aside className="contact-sidebar-col">
               <div>
                 <h5>Contact Details</h5>
-                <a href="mailto:info@dennissnellenberg.com">chandonkumer2021@gmail.com</a>
+                <a href="mailto:chandonkumer2021@gmail.com">chandonkumer2021@gmail.com</a>
                 <a href="tel:+31627847430"> 01568744186 </a>
               </div>
 
               <div>
                 <h5>Business Details</h5>
-                <p>Dennis Snellenberg B.V.</p>
+                <p>Chandon Kumar</p>
                 <p>CoC: 92411711</p>
                 <p>VAT: NL866034080B01</p>
                 <p>Location: Bangladesh</p>

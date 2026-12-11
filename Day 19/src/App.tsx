@@ -24,12 +24,12 @@ const AppShell: React.FC = () => {
     }
 
     const titles: Record<string, string> = {
-      '/': 'Dennis Snellenberg • Freelance Designer & Developer',
-      '/work': 'Work - Dennis Snellenberg',
-      '/about': 'About - Dennis Snellenberg',
-      '/contact': 'Contact - Dennis Snellenberg',
+      '/': 'Chandon Kumar • Freelance Designer & Developer',
+      '/work': 'Work - Chandon Kumar',
+      '/about': 'About - Chandon Kumar',
+      '/contact': 'Contact - Chandon Kumar',
     };
-    document.title = titles[location.pathname] || 'Dennis Snellenberg • Portfolio';
+    document.title = titles[location.pathname] || 'Chandon Kumar • Portfolio';
   }, [location.pathname, isDarkPage]);
 
   return (
