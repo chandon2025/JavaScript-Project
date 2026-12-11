@@ -176,16 +176,16 @@
   transform: translateX(-3.75em) rotate(0.001deg);
 }
 
-.nav-bar .btn-left-top .dennis {
+.nav-bar .btn-left-top .chandon {
   transform: translateX(0) rotate(0.001deg);
   padding-right: 0.25em;
 }
 
-.nav-bar .btn-left-top:hover .dennis {
+.nav-bar .btn-left-top:hover .chandon {
   transform: translateX(-3.75em) rotate(0.001deg);
 }
 
-.nav-bar .btn-left-top .snellenberg {
+.nav-bar .btn-left-top .kumar {
   position: absolute;
   left: 3.75em;
   top: 0;
@@ -194,7 +194,7 @@
   transition: var(--animation-primary);
 }
 
-.nav-bar .btn-left-top:hover .snellenberg {
+.nav-bar .btn-left-top:hover .kumar {
   transform: translateX(-0.25em) rotate(0.001deg);
   opacity: 1;
 }
