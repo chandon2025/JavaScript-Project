@@ -134,7 +134,7 @@ export const Footer: React.FC<FooterProps> = ({ compact = false }) => {
           <div className="info">
             <div>
               <h5>Version</h5>
-              <p>2022 © Edition</p>
+              <p>2026 © Edition</p>
             </div>
             <div>
               <h5>Local Time</h5>
