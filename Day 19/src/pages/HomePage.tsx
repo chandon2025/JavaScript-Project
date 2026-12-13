@@ -114,7 +114,7 @@ export const HomePage: React.FC = () => {
                 Chandon Kumar Sarker<span className="spacer">—</span>
               </h1>
               <h1 aria-hidden="true">
-                Chandon kumar Sarker<span className="spacer">—</span>
+                Chandon Kumar Sarker<span className="spacer">—</span>
               </h1>
             </div>
           </div>

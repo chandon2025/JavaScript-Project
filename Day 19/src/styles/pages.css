@@ -59,7 +59,7 @@
 .home-header .hanger {
   position: absolute;
   left: 0;
-  top: 50%;
+  top: 38%;
   transform: translateY(-50%);
   display: inline-block;
   z-index: 6;
@@ -185,6 +185,7 @@
 .home-header .row.hero-row {
   justify-content: flex-end;
   align-items: center;
+  transform: translateY(-8vh);
 }
 
 .home-header .hero-col-right {
@@ -216,12 +217,14 @@
 /* Big Marquee Name */
 .home-header .big-name {
   position: absolute;
-  bottom: 15vh;
+  top: 64%;
+  bottom: auto;
   left: 0;
   width: 100%;
   z-index: 6;
   pointer-events: none;
   overflow: hidden;
+  transform: translateY(-50%);
 }
 
 .home-header .name-h1 {
@@ -319,7 +322,7 @@
   }
   .home-header .big-name {
     bottom: unset;
-    top: 52vh;
+    top: 49vh;
   }
   .home-header .name-wrap h1 {
     font-size: max(5.5em, 17vw);
