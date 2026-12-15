@@ -15,6 +15,8 @@ export const HomePage: React.FC = () => {
   const [hoveredIdx, setHoveredIdx] = useState<number>(0);
   const [modalActive, setModalActive] = useState(false);
   const [scrollY, setScrollY] = useState(0);
+  const [nameAnimationDirection, setNameAnimationDirection] = useState<'normal' | 'reverse'>('normal');
+  const previousScrollY = useRef(0);
 
   const mouseTarget = useRef({ x: 0, y: 0 });
   const modalPos = useRef({ x: 0, y: 0 });
@@ -24,7 +26,14 @@ export const HomePage: React.FC = () => {
   const spanRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const onScroll = () => setScrollY(window.scrollY);
+    const onScroll = () => {
+      const currentScrollY = window.scrollY;
+      setScrollY(currentScrollY);
+      setNameAnimationDirection(
+        currentScrollY < previousScrollY.current ? 'reverse' : 'normal'
+      );
+      previousScrollY.current = currentScrollY;
+    };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
@@ -109,7 +118,10 @@ export const HomePage: React.FC = () => {
 
         <div className="big-name">
           <div className="name-h1">
-            <div className="name-wrap">
+            <div
+              className="name-wrap"
+              style={{ animationDirection: nameAnimationDirection }}
+            >
               <h1>
                 Chandon Kumar Sarker<span className="spacer">—</span>
               </h1>
