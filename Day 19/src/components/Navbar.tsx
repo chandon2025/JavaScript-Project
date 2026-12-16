@@ -7,9 +7,9 @@ interface NavbarProps {
 }
 
 export const SOCIAL_LINKS = [
-  { label: 'Awwwards', href: 'https://www.awwwards.com/dennissnellenberg/' },
-  { label: 'Instagram', href: 'https://www.instagram.com/codebydennis/' },
-  { label: 'Twitter', href: 'https://twitter.com/codebydennis' },
+  { label: 'Awwwards', href: '' },
+  { label: 'Instagram', href: '' },
+  { label: 'Github', href: 'https://github.com/chandon2025' },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/chandon-kumer-1a6444341' },
 ];
 
