@@ -10,7 +10,7 @@ export const SOCIAL_LINKS = [
   { label: 'Awwwards', href: 'https://www.awwwards.com/dennissnellenberg/' },
   { label: 'Instagram', href: 'https://www.instagram.com/codebydennis/' },
   { label: 'Twitter', href: 'https://twitter.com/codebydennis' },
-  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/dennissnellenberg/' },
+  { label: 'LinkedIn', href: 'https://www.linkedin.com/in/chandon-kumer-1a6444341' },
 ];
 
 export const Navbar: React.FC<NavbarProps> = ({ theme = 'dark' }) => {
