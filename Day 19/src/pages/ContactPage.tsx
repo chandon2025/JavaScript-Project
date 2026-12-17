@@ -34,7 +34,7 @@ export const ContactPage: React.FC = () => {
             </div>
             <div className="col-avatar">
               <div className="avatar-circle">
-                <img src="/assets/img/portrait.jpg" alt="Portfolio portrait" />
+                <img src="/assets/img/portrait.jpeg" alt="Portfolio portrait" />
               </div>
               <DiagonalArrow color="#FFFFFF" size={14} />
             </div>

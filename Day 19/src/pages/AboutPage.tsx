@@ -35,7 +35,7 @@ export const AboutPage: React.FC = () => {
             </div>
             <div className="col-right">
               <div className="portrait-frame">
-                <img src="/assets/img/portrait.jpg" alt="Portfolio portrait" />
+                <img src="/assets/img/portrait.jpeg" alt="Portfolio portrait" />
               </div>
             </div>
           </div>

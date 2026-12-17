@@ -7,7 +7,7 @@ interface NavbarProps {
 }
 
 export const SOCIAL_LINKS = [
-  { label: 'Awwwards', href: '' },
+  { label: 'Portfolio', href: '' },
   { label: 'Instagram', href: '' },
   { label: 'Github', href: 'https://github.com/chandon2025' },
   { label: 'LinkedIn', href: 'https://www.linkedin.com/in/chandon-kumer-1a6444341' },
