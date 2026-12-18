@@ -3,18 +3,18 @@ import { MagneticButton } from './MagneticButton';
 import { DiagonalArrow } from './Globe';
 import { SOCIAL_LINKS } from './Navbar';
 
-export const useLocalTimeCET = () => {
+export const useLocalTimeBDT = () => {
   const formatTime = () => {
     try {
-      return new Intl.DateTimeFormat('en-US', {
-        timeZone: 'Europe/Amsterdam',
+      const time = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'Asia/Dhaka',
         hour: '2-digit',
         minute: '2-digit',
         hour12: true,
-        timeZoneName: 'short',
       }).format(new Date());
+      return `${time} BDT`;
     } catch {
-      return '04:41 PM CET';
+      return '04:41 PM BDT';
     }
   };
 
@@ -33,7 +33,7 @@ interface FooterProps {
 }
 
 export const Footer: React.FC<FooterProps> = ({ compact = false }) => {
-  const localTime = useLocalTimeCET();
+  const localTime = useLocalTimeBDT();
   const [curveHeight, setCurveHeight] = useState(10);
 
   useEffect(() => {
