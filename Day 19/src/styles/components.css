@@ -135,10 +135,15 @@
   bottom: unset;
 }
 
-/* © Code by Chandon Kumar hover animation */
+/* Developer credit interaction */
 .nav-bar .btn-left-top .btn-text {
   padding-left: 0;
   padding-right: 0;
+}
+
+.nav-bar .btn-left-top .btn-click {
+  font: inherit;
+  text-align: left;
 }
 
 .nav-bar .btn-left-top .credit {
@@ -147,8 +152,17 @@
   display: inline-block;
 }
 
-.nav-bar .btn-left-top:hover .credit {
+.nav-bar .btn-left-top:hover .credit,
+.nav-bar .btn-left-top.active .credit {
   transform: rotate(360deg);
+}
+
+.nav-bar .btn-left-top.active .credit {
+  display: none;
+}
+
+.nav-bar .btn-left-top.active .cbd {
+  margin-left: 0;
 }
 
 .nav-bar .btn-left-top .cbd {
@@ -172,31 +186,9 @@
   padding-right: 0.25em;
 }
 
-.nav-bar .btn-left-top:hover .code-by {
-  transform: translateX(-3.75em) rotate(0.001deg);
-}
-
 .nav-bar .btn-left-top .chandon {
   transform: translateX(0) rotate(0.001deg);
   padding-right: 0.25em;
-}
-
-.nav-bar .btn-left-top:hover .chandon {
-  transform: translateX(-3.75em) rotate(0.001deg);
-}
-
-.nav-bar .btn-left-top .kumar {
-  position: absolute;
-  left: 3.75em;
-  top: 0;
-  transform: translateX(3.75em) rotate(0.001deg);
-  opacity: 0;
-  transition: var(--animation-primary);
-}
-
-.nav-bar .btn-left-top:hover .kumar {
-  transform: translateX(-0.25em) rotate(0.001deg);
-  opacity: 1;
 }
 
 .nav-bar .btn-left-top.btn-link .btn-click::after {

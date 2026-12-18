@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import { useLocation } from 'react-router-dom';
 import { MagneticButton } from './MagneticButton';
 
 interface NavbarProps {
@@ -17,6 +17,7 @@ export const Navbar: React.FC<NavbarProps> = ({ theme = 'dark' }) => {
   const location = useLocation();
   const [navOpen, setNavOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+  const [creditExpanded, setCreditExpanded] = useState(false);
 
   useEffect(() => {
     setNavOpen(false);
@@ -48,23 +49,32 @@ export const Navbar: React.FC<NavbarProps> = ({ theme = 'dark' }) => {
     <>
       <header className={`nav-bar${theme === 'dark' ? ' theme-dark' : ''}`}>
         <div className="credits-top">
-          <div className="btn btn-link btn-left-top">
-            <Link to="/" className="btn-click">
+          <div className={`btn btn-link btn-left-top${creditExpanded ? ' active' : ''}`}>
+            <button
+              type="button"
+              className="btn-click"
+              aria-label={creditExpanded ? 'Show developer credit' : 'Show full developer name'}
+              aria-expanded={creditExpanded}
+              onClick={() => setCreditExpanded((expanded) => !expanded)}
+            >
               <div className="btn-text">
                 <div className="btn-text-inner">
                   <div className="credit">
                     <span>©</span>
                   </div>
                   <div className="cbd">
-                    <span className="code-by">Developed by</span>
-                    <span className="chandon">
-                      <span className="chandon-span">Chandon</span>{' '}
-                      <span className="kumar">Kumar</span>
-                    </span>
+                    {creditExpanded ? (
+                      <span>Chandon Kumar</span>
+                    ) : (
+                      <>
+                        <span className="code-by">Developed by</span>
+                        <span className="chandon">Chandon</span>
+                      </>
+                    )}
                   </div>
                 </div>
               </div>
-            </Link>
+            </button>
           </div>
         </div>
 
