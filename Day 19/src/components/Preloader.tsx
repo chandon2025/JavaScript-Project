@@ -2,11 +2,12 @@ import React, { useEffect, useState } from 'react';
 
 const GREETINGS = [
   'Hello',
+  'নমস্তে',
+  'Assalamualaikum',
   'Bonjour',
   'स्वागत हे',
   'Ciao',
   'Olá',
-  'おい',
   'Hallå',
   'Guten tag',
   'Hallo',
