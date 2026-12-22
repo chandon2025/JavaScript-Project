@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { useLocation } from 'react-router-dom';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { MagneticButton } from './MagneticButton';
 
 interface NavbarProps {
@@ -15,9 +15,9 @@ export const SOCIAL_LINKS = [
 
 export const Navbar: React.FC<NavbarProps> = ({ theme = 'dark' }) => {
   const location = useLocation();
+  const navigate = useNavigate();
   const [navOpen, setNavOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
-  const [creditExpanded, setCreditExpanded] = useState(false);
 
   useEffect(() => {
     setNavOpen(false);
@@ -45,17 +45,23 @@ export const Navbar: React.FC<NavbarProps> = ({ theme = 'dark' }) => {
     return location.pathname.startsWith(path);
   };
 
+  const goToHomeHero = () => {
+    if (location.pathname !== '/') {
+      navigate('/');
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   return (
     <>
       <header className={`nav-bar${theme === 'dark' ? ' theme-dark' : ''}`}>
         <div className="credits-top">
-          <div className={`btn btn-link btn-left-top${creditExpanded ? ' active' : ''}`}>
+          <div className="btn btn-link btn-left-top">
             <button
               type="button"
               className="btn-click"
-              aria-label={creditExpanded ? 'Show developer credit' : 'Show full developer name'}
-              aria-expanded={creditExpanded}
-              onClick={() => setCreditExpanded((expanded) => !expanded)}
+              aria-label="Go to the homepage hero"
+              onClick={goToHomeHero}
             >
               <div className="btn-text">
                 <div className="btn-text-inner">
@@ -63,14 +69,8 @@ export const Navbar: React.FC<NavbarProps> = ({ theme = 'dark' }) => {
                     <span>©</span>
                   </div>
                   <div className="cbd">
-                    {creditExpanded ? (
-                      <span>Chandon Kumar</span>
-                    ) : (
-                      <>
-                        <span className="code-by">Developed by</span>
-                        <span className="chandon">Chandon</span>
-                      </>
-                    )}
+                    <span className="code-by">Developed by</span>
+                    <span className="chandon">Chandon</span>
                   </div>
                 </div>
               </div>

@@ -152,17 +152,8 @@
   display: inline-block;
 }
 
-.nav-bar .btn-left-top:hover .credit,
-.nav-bar .btn-left-top.active .credit {
+.nav-bar .btn-left-top:hover .credit {
   transform: rotate(360deg);
-}
-
-.nav-bar .btn-left-top.active .credit {
-  display: none;
-}
-
-.nav-bar .btn-left-top.active .cbd {
-  margin-left: 0;
 }
 
 .nav-bar .btn-left-top .cbd {
